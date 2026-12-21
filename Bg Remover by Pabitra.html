@@ -1,0 +1,1805 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Background & Outline Editor</title>
+  <link rel="icon" type="image/png" href="data:image/png;base64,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" />
+  <style>
+    :root[data-theme="light"] {
+      --bg: #f4f6f8;
+      --card: #ffffff;
+      --subcard: #f8fafc;
+      --border: #d0d7de;
+      --primary: #2563eb;
+      --primary-text: #ffffff;
+      --active-bg: #eff6ff;
+      --ai-accent: #7c3aed;
+      --ai-bg: #f5f3ff;
+      --text: #000000;
+      --muted: #334155;
+      --checker-a: #ffffff;
+      --checker-b: #e5e7eb;
+    }
+    :root[data-theme="dark"] {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --subcard: #0f172a;
+      --border: #334155;
+      --primary: #3b82f6;
+      --primary-text: #ffffff;
+      --active-bg: #172554;
+      --ai-accent: #a78bfa;
+      --ai-bg: #2e1065;
+      --text: #ffffff;
+      --muted: #cbd5e1;
+      --checker-a: #1e293b;
+      --checker-b: #334155;
+    }
+    * { box-sizing: border-box; color: var(--text); }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      margin: 0;
+      padding: 0.9rem;
+      transition: background 0.2s, color 0.2s;
+    }
+    .container {
+      max-width: 1360px;
+      margin: 0 auto;
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 0.9rem;
+      flex-wrap: wrap;
+    }
+    h2 {
+      margin: 0;
+      font-size: 1.35rem;
+    }
+    .workspace {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+      align-items: start;
+    }
+    @media (min-width: 960px) {
+      .workspace {
+        grid-template-columns: minmax(420px, 560px) 1fr;
+      }
+      .canvas-column {
+        position: sticky;
+        top: 0.9rem;
+      }
+    }
+    .editor-column {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+    .ai-suite-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.75rem;
+    }
+    @media (min-width: 640px) {
+      .ai-suite-row {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.85rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+    }
+    .card-title {
+      font-weight: 700;
+      font-size: 0.92rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.4rem;
+      flex-wrap: wrap;
+    }
+    .row {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+    button, select, input[type="file"] {
+      padding: 0.42rem 0.65rem;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--subcard);
+      color: var(--text);
+      font-size: 0.86rem;
+      cursor: pointer;
+    }
+    button.primary {
+      background: var(--primary);
+      color: var(--primary-text);
+      border-color: var(--primary);
+      font-weight: 600;
+    }
+    button.active {
+      outline: 2px solid var(--primary);
+      background: var(--active-bg);
+    }
+    button.ai-btn.active {
+      outline: 2px solid var(--ai-accent);
+      background: var(--ai-bg);
+      font-weight: 700;
+    }
+    button:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+    .cache-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      font-size: 0.72rem;
+      padding: 0.16rem 0.45rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--subcard);
+      color: var(--muted);
+    }
+    .info-btn {
+      width: 32px;
+      height: 32px;
+      padding: 0;
+      border-radius: 50%;
+      font-weight: 700;
+      font-style: italic;
+      font-family: Georgia, serif;
+      font-size: 1rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    input[type="color"] {
+      width: 40px;
+      height: 32px;
+      padding: 2px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--subcard);
+      cursor: pointer;
+    }
+    label.slider-label {
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    label.slider-label span.val-row {
+      display: flex;
+      justify-content: space-between;
+      color: var(--text);
+    }
+    input[type="range"] {
+      width: 100%;
+      margin: 0;
+      cursor: pointer;
+    }
+    .slots-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+    .color-slot {
+      background: var(--subcard);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.65rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+    .slot-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.4rem;
+      flex-wrap: wrap;
+    }
+    .slot-badge {
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+    .canvas-column {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.85rem;
+    }
+    .canvas-column.drag-over {
+      outline: 2px dashed var(--primary);
+      background: var(--active-bg);
+    }
+    .hint {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 0.65rem;
+    }
+    .canvas-wrap {
+      background-color: var(--checker-a);
+      background-image:
+        linear-gradient(45deg, var(--checker-b) 25%, transparent 25%),
+        linear-gradient(-45deg, var(--checker-b) 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, var(--checker-b) 75%),
+        linear-gradient(-45deg, transparent 75%, var(--checker-b) 75%);
+      background-size: 20px 20px;
+      background-position: 0 0, 0 10px, 10px -10px, -10px 0;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.5rem;
+      text-align: center;
+      min-height: 260px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: auto;
+    }
+    canvas {
+      max-width: 100%;
+      max-height: 75vh;
+      height: auto;
+      touch-action: none;
+      cursor: grab;
+      display: block;
+    }
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.55);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      z-index: 1000;
+    }
+    .modal-backdrop.open {
+      display: flex;
+    }
+    .modal-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      max-width: 440px;
+      width: 100%;
+      padding: 1.1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+    .modal-text {
+      white-space: pre-line;
+      line-height: 1.5;
+      font-size: 0.92rem;
+    }
+    .click-here-link {
+      color: #2563eb;
+      font-weight: 700;
+      text-decoration: underline;
+      cursor: pointer;
+    }
+    :root[data-theme="dark"] .click-here-link {
+      color: #60a5fa;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <h2>Background & Outline Editor</h2>
+      <div class="row">
+        <button id="infoBtn" type="button" class="info-btn" title="Info & Feedback">i</button>
+        <button id="themeToggleBtn" type="button" title="Shortcut: T">Dark Mode (T)</button>
+      </div>
+    </div>
+
+    <div class="workspace">
+      <!-- LEFT: EDITOR CONTROLS -->
+      <div class="editor-column">
+        <!-- 1. File, History & Export -->
+        <div class="card">
+          <div class="card-title">1. Image, History & Export</div>
+          <input type="file" id="uploadInput" accept="image/*" />
+          <div class="row">
+            <button id="undoBtn" type="button" title="Ctrl+Z" disabled>Undo</button>
+            <button id="redoBtn" type="button" title="Ctrl+Y" disabled>Redo</button>
+            <button id="resetBtn" type="button" disabled>Reset</button>
+            <button id="downloadPngBtn" type="button" class="primary" title="Shortcut: P or Ctrl+S" disabled>Download PNG (P)</button>
+            <button id="downloadJpgBtn" type="button" class="primary" title="Shortcut: J or Ctrl+S" disabled>Download JPG (J)</button>
+          </div>
+        </div>
+
+        <!-- 2. AI Mode (Portrait & Passport) BESIDE Background Replacement & Auto Outline Detection -->
+        <div class="ai-suite-row">
+          <div class="card">
+            <div class="card-title">
+              <span>AI Mode (Portrait & Passport)</span>
+              <span id="aiCacheStatusBadge" class="cache-badge">Cache: Checking...</span>
+            </div>
+            <div class="row">
+              <button id="aiModeToggleBtn" type="button" class="ai-btn" title="Shortcut: A" aria-pressed="false">AI Mode: OFF (A)</button>
+              <button id="aiReRunBtn" type="button" disabled>Re-Detect</button>
+              <button id="aiClearCacheBtn" type="button" style="font-size:0.76rem; padding:0.3rem 0.5rem;" title="Clear Browser Cache API model storage">Clear Cache</button>
+            </div>
+            <label class="slider-label" id="aiRefineWrap">
+              <span class="val-row"><span>Edge Cutoff</span><strong id="aiThresholdVal">50%</strong></span>
+              <input type="range" id="aiThresholdInput" min="15" max="85" value="50" />
+            </label>
+          </div>
+
+          <div class="card">
+            <div class="card-title">Background Replacement</div>
+            <select id="bgTypeInput">
+              <option value="transparent">Transparent (PNG)</option>
+              <option value="solid">Solid Color (Wheel)</option>
+            </select>
+            <label class="row" style="font-size:0.84rem; cursor:pointer;">
+              <span>Color Wheel:</span>
+              <input type="color" id="bgColorInput" value="#3b82f6" />
+            </label>
+          </div>
+
+          <div class="card">
+            <div class="card-title">Auto Outline Detection</div>
+            <label class="row" style="font-size:0.86rem; cursor:pointer;">
+              <input type="checkbox" id="outlineToggle" />
+              <span>Enable Outline</span>
+            </label>
+            <label class="row" style="font-size:0.84rem; cursor:pointer;">
+              <span>Color:</span>
+              <input type="color" id="outlineColorInput" value="#ffffff" />
+            </label>
+            <label class="slider-label">
+              <span class="val-row"><span>Thickness</span><strong id="outlineSizeVal">6px</strong></span>
+              <input type="range" id="outlineSizeInput" min="1" max="25" value="6" />
+            </label>
+          </div>
+        </div>
+
+        <!-- 3. Outline Editor -->
+        <div class="card">
+          <div class="card-title">3. Outline Editor</div>
+          <div class="row">
+            <button id="toolOutlineSelectBtn" type="button" class="active">Outline Selector</button>
+            <button id="toolRestoreBtn" type="button">Restore Subject</button>
+            <button id="smartOutlineToggleBtn" type="button" aria-pressed="false">Smart</button>
+          </div>
+          <div class="row">
+            <button id="autoOutlineBtn" type="button">Auto Outline</button>
+            <button id="clearOutlineBtn" type="button">Clear Outline</button>
+            <button id="clearSubjectBtn" type="button">Clear Subject</button>
+            <label class="row" style="font-size:0.82rem; cursor:pointer;">
+              <input type="checkbox" id="invertOutlineToggle" />
+              <span>Invert</span>
+            </label>
+          </div>
+          <label class="slider-label" id="restoreBrushWrap" style="display:none;">
+            <span class="val-row"><span>Restore Brush Size</span><strong id="restoreBrushVal">24px</strong></span>
+            <input type="range" id="restoreBrushInput" min="6" max="80" value="24" />
+          </label>
+        </div>
+
+        <!-- 4. Remove Up to 7 Colors -->
+        <div class="card">
+          <div class="card-title">
+            <span>4. Remove Colors (<span id="slotCountLabel">1</span>/7)</span>
+            <button id="addSlotBtn" type="button">+ Add Color</button>
+          </div>
+          <div class="row">
+            <button id="toolPickBtn" type="button">Pick Color</button>
+            <span style="font-size:0.82rem;">Active Slot: <strong id="activeSlotLabel">#1</strong></span>
+            <button id="autoEdgeBtn" type="button" style="padding:0.25rem 0.5rem; font-size:0.78rem;">Auto Edges</button>
+            <button id="clearRestoresBtn" type="button" style="padding:0.25rem 0.5rem; font-size:0.78rem;">Clear Restores</button>
+          </div>
+          <div id="slotsContainer" class="slots-list"></div>
+        </div>
+      </div>
+
+      <!-- RIGHT: OUTPUT CANVAS -->
+      <div class="canvas-column" id="canvasDropZone">
+        <div class="hint" id="statusHint">Drag & drop or paste (Ctrl+V) an image onto the canvas, or press A for AI Mode. Pick Color is OFF by default.</div>
+        <div class="canvas-wrap">
+          <canvas id="editorCanvas"></canvas>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Info Modal -->
+  <div id="infoModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="infoModalTitle">
+    <div class="modal-box">
+      <div class="card-title">
+        <span id="infoModalTitle">Information</span>
+        <button id="closeInfoModalBtn" type="button">Close</button>
+      </div>
+      <div class="modal-text">Dear user if you have suggestion or faced bugs or problems email me or <a id="gmailClickHere" class="click-here-link" href="https://mail.google.com/mail/?view=cm&fs=1&to=baroariemail1@gmail.com" target="_blank" rel="noopener noreferrer">click here</a>.
+A Software of Pabitra pal
+Email:- baroariemail1@gmail.com</div>
+    </div>
+  </div>
+
+  <!-- Ctrl+S Download Format Confirmation Modal -->
+  <div id="saveFormatModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="saveFormatTitle">
+    <div class="modal-box">
+      <div class="card-title">
+        <span id="saveFormatTitle">Choose Download Format</span>
+        <button id="cancelSaveFormatBtn" type="button">Cancel</button>
+      </div>
+      <div class="modal-text">Which format would you like to download?</div>
+      <div class="row">
+        <button id="confirmDownloadPngBtn" type="button" class="primary">Download PNG (P)</button>
+        <button id="confirmDownloadJpgBtn" type="button" class="primary">Download JPG (J)</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const MAX_SLOTS = 7;
+    const DEFAULT_COLORS = ["#3b9ab2", "#ffffff", "#000000", "#22c55e", "#ef4444", "#eab308", "#ec4899"];
+
+    // Browser Cache API & Lightweight Portrait/Passport AI Model Configuration
+    const AI_CACHE_NAME = "bg-outline-portrait-ai-v1";
+    const MEDIAPIPE_VISION_VERSION = "0.10.14";
+    const MEDIAPIPE_BUNDLE_URL = `https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@${MEDIAPIPE_VISION_VERSION}/vision_bundle.mjs`;
+    const MEDIAPIPE_WASM_BASE = `https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@${MEDIAPIPE_VISION_VERSION}/wasm`;
+    const SELFIE_MODEL_URL = "https://storage.googleapis.com/mediapipe-models/image_segmenter/selfie_segmenter/float16/latest/selfie_segmenter.tflite";
+
+    const htmlEl = document.documentElement;
+    const infoBtn = document.getElementById("infoBtn");
+    const infoModal = document.getElementById("infoModal");
+    const closeInfoModalBtn = document.getElementById("closeInfoModalBtn");
+    const gmailClickHere = document.getElementById("gmailClickHere");
+    const saveFormatModal = document.getElementById("saveFormatModal");
+    const cancelSaveFormatBtn = document.getElementById("cancelSaveFormatBtn");
+    const confirmDownloadPngBtn = document.getElementById("confirmDownloadPngBtn");
+    const confirmDownloadJpgBtn = document.getElementById("confirmDownloadJpgBtn");
+    const themeToggleBtn = document.getElementById("themeToggleBtn");
+    const uploadInput = document.getElementById("uploadInput");
+    const undoBtn = document.getElementById("undoBtn");
+    const redoBtn = document.getElementById("redoBtn");
+    const resetBtn = document.getElementById("resetBtn");
+    const downloadPngBtn = document.getElementById("downloadPngBtn");
+    const downloadJpgBtn = document.getElementById("downloadJpgBtn");
+    const aiModeToggleBtn = document.getElementById("aiModeToggleBtn");
+    const aiReRunBtn = document.getElementById("aiReRunBtn");
+    const aiClearCacheBtn = document.getElementById("aiClearCacheBtn");
+    const aiCacheStatusBadge = document.getElementById("aiCacheStatusBadge");
+    const aiThresholdInput = document.getElementById("aiThresholdInput");
+    const aiThresholdVal = document.getElementById("aiThresholdVal");
+    const addSlotBtn = document.getElementById("addSlotBtn");
+    const toolPickBtn = document.getElementById("toolPickBtn");
+    const toolOutlineSelectBtn = document.getElementById("toolOutlineSelectBtn");
+    const toolRestoreBtn = document.getElementById("toolRestoreBtn");
+    const smartOutlineToggleBtn = document.getElementById("smartOutlineToggleBtn");
+    const autoOutlineBtn = document.getElementById("autoOutlineBtn");
+    const clearOutlineBtn = document.getElementById("clearOutlineBtn");
+    const clearSubjectBtn = document.getElementById("clearSubjectBtn");
+    const invertOutlineToggle = document.getElementById("invertOutlineToggle");
+    const autoEdgeBtn = document.getElementById("autoEdgeBtn");
+    const clearRestoresBtn = document.getElementById("clearRestoresBtn");
+    const restoreBrushWrap = document.getElementById("restoreBrushWrap");
+    const restoreBrushInput = document.getElementById("restoreBrushInput");
+    const restoreBrushVal = document.getElementById("restoreBrushVal");
+    const slotCountLabel = document.getElementById("slotCountLabel");
+    const activeSlotLabel = document.getElementById("activeSlotLabel");
+    const slotsContainer = document.getElementById("slotsContainer");
+    const bgTypeInput = document.getElementById("bgTypeInput");
+    const bgColorInput = document.getElementById("bgColorInput");
+    const outlineToggle = document.getElementById("outlineToggle");
+    const outlineColorInput = document.getElementById("outlineColorInput");
+    const outlineSizeInput = document.getElementById("outlineSizeInput");
+    const outlineSizeVal = document.getElementById("outlineSizeVal");
+    const statusHint = document.getElementById("statusHint");
+    const canvasDropZone = document.getElementById("canvasDropZone");
+    const canvas = document.getElementById("editorCanvas");
+    const ctx = canvas.getContext("2d", { willReadFrequently: true });
+
+    let originalImageData = null;
+    // Pick Color is turned OFF by default
+    let canvasMode = "outlineSelect"; // "none", "pick", "outlineSelect", "restore"
+    let smartOutlineRemoval = false;
+    let aiModeEnabled = false;
+    let aiConfidenceMask = null;
+    let aiSegmenterInstance = null;
+    let aiLoadingPromise = null;
+    let isRestoringStroke = false;
+    let draggedVertexIndex = -1;
+    let hoveredVertexIndex = -1;
+    let restoredPoints = [];
+    let selectorPolygon = [];
+    let activeSlotIndex = 0;
+    let antOffset = 0;
+
+    let slots = [createSlot(0)];
+
+    // Undo / Redo state stack
+    let history = [];
+    let historyIndex = -1;
+    let isRestoringHistory = false;
+
+    // --- Browser Cache API Helpers for Offline/Instant AI Model Loading ---
+    async function fetchWithBrowserCache(url, asBlobUrl = false) {
+      if ("caches" in window) {
+        try {
+          const cache = await caches.open(AI_CACHE_NAME);
+          let response = await cache.match(url);
+          if (!response) {
+            response = await fetch(url, { mode: "cors" });
+            if (!response.ok) throw new Error(`HTTP ${response.status} fetching ${url}`);
+            await cache.put(url, response.clone());
+          }
+          if (asBlobUrl) {
+            return URL.createObjectURL(await response.blob());
+          }
+          return new Uint8Array(await response.arrayBuffer());
+        } catch (err) {
+          console.warn("Cache API fallback to network:", err);
+        }
+      }
+      const directRes = await fetch(url, { mode: "cors" });
+      if (!directRes.ok) throw new Error(`HTTP ${directRes.status}`);
+      if (asBlobUrl) {
+        return URL.createObjectURL(await directRes.blob());
+      }
+      return new Uint8Array(await directRes.arrayBuffer());
+    }
+
+    async function refreshCacheBadge() {
+      if (!("caches" in window)) {
+        aiCacheStatusBadge.textContent = "Cache: Unsupported";
+        return;
+      }
+      try {
+        const cache = await caches.open(AI_CACHE_NAME);
+        const match = await cache.match(SELFIE_MODEL_URL);
+        aiCacheStatusBadge.textContent = match ? "Cache: Ready (244 KB)" : "Cache: Not Downloaded";
+      } catch {
+        aiCacheStatusBadge.textContent = "Cache: Unavailable";
+      }
+    }
+
+    async function getPortraitSegmenter() {
+      if (aiSegmenterInstance) return aiSegmenterInstance;
+      if (aiLoadingPromise) return aiLoadingPromise;
+
+      aiLoadingPromise = (async () => {
+        statusHint.textContent = "Loading lightweight Portrait/Passport AI model via Browser Cache API...";
+        aiCacheStatusBadge.textContent = "Cache: Loading AI...";
+
+        const [modelBytes, visionModule] = await Promise.all([
+          fetchWithBrowserCache(SELFIE_MODEL_URL, false),
+          import(MEDIAPIPE_BUNDLE_URL)
+        ]);
+
+        await Promise.all([
+          fetchWithBrowserCache(`${MEDIAPIPE_WASM_BASE}/vision_wasm_internal.js`, false).catch(() => null),
+          fetchWithBrowserCache(`${MEDIAPIPE_WASM_BASE}/vision_wasm_internal.wasm`, false).catch(() => null)
+        ]);
+
+        const { FilesetResolver, ImageSegmenter } = visionModule;
+        const fileset = await FilesetResolver.forVisionTasks(MEDIAPIPE_WASM_BASE);
+
+        aiSegmenterInstance = await ImageSegmenter.createFromOptions(fileset, {
+          baseOptions: {
+            modelAssetBuffer: modelBytes,
+            delegate: "GPU"
+          },
+          runningMode: "IMAGE",
+          outputCategoryMask: false,
+          outputConfidenceMasks: true
+        });
+
+        await refreshCacheBadge();
+        return aiSegmenterInstance;
+      })();
+
+      try {
+        return await aiLoadingPromise;
+      } catch (err) {
+        aiLoadingPromise = null;
+        throw err;
+      }
+    }
+
+    async function runPortraitAISegmentation(commitAfter = true) {
+      if (!originalImageData) return;
+      try {
+        aiModeToggleBtn.disabled = true;
+        aiReRunBtn.disabled = true;
+
+        const segmenter = await getPortraitSegmenter();
+        statusHint.textContent = "AI detecting portrait subject & background...";
+
+        const srcCanvas = document.createElement("canvas");
+        srcCanvas.width = canvas.width;
+        srcCanvas.height = canvas.height;
+        srcCanvas.getContext("2d").putImageData(originalImageData, 0, 0);
+
+        const result = segmenter.segment(srcCanvas);
+        if (result && result.confidenceMasks && result.confidenceMasks.length > 0) {
+          const mask = result.confidenceMasks[0];
+          const rawFloat = mask.getAsFloat32Array();
+          aiConfidenceMask = new Float32Array(rawFloat);
+          if (typeof result.close === "function") result.close();
+        }
+
+        statusHint.textContent = "AI Portrait Cutout complete! Adjust Edge Cutoff or use Restore Subject to refine.";
+        render();
+        if (commitAfter) commitHistory();
+      } catch (err) {
+        console.error("AI Portrait Segmentation error:", err);
+        aiModeEnabled = false;
+        syncToolButtons();
+        statusHint.textContent = "AI model could not load (check internet connection for first download).";
+      } finally {
+        aiModeToggleBtn.disabled = false;
+        aiReRunBtn.disabled = !originalImageData;
+      }
+    }
+
+    async function toggleAIMode() {
+      aiModeEnabled = !aiModeEnabled;
+      syncToolButtons();
+      if (aiModeEnabled) {
+        if (originalImageData) {
+          await runPortraitAISegmentation(true);
+        } else {
+          statusHint.textContent = "AI Mode ON (A). Drag & drop, paste, or upload a portrait/passport photo.";
+          getPortraitSegmenter().catch(() => {});
+        }
+      } else {
+        statusHint.textContent = "AI Mode OFF (A). Using manual Outline & Color removal settings.";
+        render();
+        commitHistory();
+      }
+    }
+
+    aiModeToggleBtn.addEventListener("click", toggleAIMode);
+
+    aiReRunBtn.addEventListener("click", () => {
+      if (!originalImageData) return;
+      aiModeEnabled = true;
+      syncToolButtons();
+      runPortraitAISegmentation(true);
+    });
+
+    aiClearCacheBtn.addEventListener("click", async () => {
+      if ("caches" in window) {
+        await caches.delete(AI_CACHE_NAME);
+        aiSegmenterInstance = null;
+        aiLoadingPromise = null;
+        await refreshCacheBadge();
+        statusHint.textContent = "Cleared AI model from Browser Cache API.";
+      }
+    });
+
+    aiThresholdInput.addEventListener("input", () => {
+      aiThresholdVal.textContent = aiThresholdInput.value + "%";
+      if (aiModeEnabled && aiConfidenceMask) render();
+    });
+    aiThresholdInput.addEventListener("change", commitHistory);
+
+    // Info & Email modal handlers
+    infoBtn.addEventListener("click", () => {
+      infoModal.classList.add("open");
+    });
+    closeInfoModalBtn.addEventListener("click", () => {
+      infoModal.classList.remove("open");
+    });
+    infoModal.addEventListener("click", (e) => {
+      if (e.target === infoModal) infoModal.classList.remove("open");
+    });
+    gmailClickHere.addEventListener("click", (e) => {
+      e.preventDefault();
+      const gmailWebUrl = "https://mail.google.com/mail/?view=cm&fs=1&to=baroariemail1@gmail.com";
+      const mailtoUrl = "mailto:baroariemail1@gmail.com";
+      const win = window.open(gmailWebUrl, "_blank", "noopener,noreferrer");
+      if (!win) {
+        window.location.href = mailtoUrl;
+      }
+    });
+
+    // Save format modal handlers
+    function openSaveFormatModal() {
+      if (!originalImageData || downloadPngBtn.disabled) return;
+      saveFormatModal.classList.add("open");
+    }
+    function closeSaveFormatModal() {
+      saveFormatModal.classList.remove("open");
+    }
+    cancelSaveFormatBtn.addEventListener("click", closeSaveFormatModal);
+    saveFormatModal.addEventListener("click", (e) => {
+      if (e.target === saveFormatModal) closeSaveFormatModal();
+    });
+    confirmDownloadPngBtn.addEventListener("click", () => {
+      closeSaveFormatModal();
+      triggerDownload("png");
+    });
+    confirmDownloadJpgBtn.addEventListener("click", () => {
+      closeSaveFormatModal();
+      triggerDownload("jpg");
+    });
+
+    function createSlot(index) {
+      return {
+        id: Date.now() + "-" + index + "-" + Math.random().toString(16).slice(2, 6),
+        enabled: true,
+        color: DEFAULT_COLORS[index % DEFAULT_COLORS.length],
+        tolerance: 70,
+        feather: 2,
+        mode: "flood",
+        seeds: [],
+        hasColor: false
+      };
+    }
+
+    function snapshotState() {
+      return {
+        canvasMode,
+        smartOutlineRemoval,
+        aiModeEnabled,
+        aiThreshold: Number(aiThresholdInput.value),
+        activeSlotIndex,
+        restoreBrushSize: Number(restoreBrushInput.value),
+        restoredPoints: restoredPoints.map(p => ({ x: p.x, y: p.y, r: p.r })),
+        selectorPolygon: selectorPolygon.map(p => ({ x: p.x, y: p.y })),
+        invertOutline: invertOutlineToggle.checked,
+        bgType: bgTypeInput.value,
+        bgColor: bgColorInput.value,
+        outlineEnabled: outlineToggle.checked,
+        outlineColor: outlineColorInput.value,
+        outlineSize: Number(outlineSizeInput.value),
+        slots: slots.map(s => ({
+          id: s.id,
+          enabled: s.enabled,
+          color: s.color,
+          tolerance: s.tolerance,
+          feather: s.feather,
+          mode: s.mode,
+          seeds: s.seeds.map(pt => ({ x: pt.x, y: pt.y })),
+          hasColor: s.hasColor
+        }))
+      };
+    }
+
+    function applySnapshot(snap) {
+      canvasMode = snap.canvasMode || "outlineSelect";
+      smartOutlineRemoval = Boolean(snap.smartOutlineRemoval);
+      aiModeEnabled = Boolean(snap.aiModeEnabled);
+      aiThresholdInput.value = snap.aiThreshold || 50;
+      aiThresholdVal.textContent = aiThresholdInput.value + "%";
+      activeSlotIndex = Math.min(snap.activeSlotIndex, snap.slots.length - 1);
+      restoreBrushInput.value = snap.restoreBrushSize || 24;
+      restoreBrushVal.textContent = restoreBrushInput.value + "px";
+      restoredPoints = (snap.restoredPoints || []).map(p => ({ x: p.x, y: p.y, r: p.r }));
+      selectorPolygon = (snap.selectorPolygon || []).map(p => ({ x: p.x, y: p.y }));
+      invertOutlineToggle.checked = Boolean(snap.invertOutline);
+      bgTypeInput.value = snap.bgType;
+      bgColorInput.value = snap.bgColor;
+      outlineToggle.checked = snap.outlineEnabled;
+      outlineColorInput.value = snap.outlineColor;
+      outlineSizeInput.value = snap.outlineSize;
+      outlineSizeVal.textContent = snap.outlineSize + "px";
+      slots = snap.slots.map(s => ({
+        id: s.id,
+        enabled: s.enabled,
+        color: s.color,
+        tolerance: s.tolerance,
+        feather: s.feather,
+        mode: s.mode,
+        seeds: s.seeds.map(pt => ({ x: pt.x, y: pt.y })),
+        hasColor: s.hasColor
+      }));
+      syncToolButtons();
+      renderSlotsUI();
+      updateHistoryButtons();
+      render();
+    }
+
+    function commitHistory() {
+      if (isRestoringHistory || !originalImageData) return;
+      const currentSnap = snapshotState();
+      if (historyIndex >= 0 && JSON.stringify(history[historyIndex]) === JSON.stringify(currentSnap)) {
+        return;
+      }
+      history = history.slice(0, historyIndex + 1);
+      history.push(currentSnap);
+      historyIndex = history.length - 1;
+      updateHistoryButtons();
+    }
+
+    function updateHistoryButtons() {
+      undoBtn.disabled = historyIndex <= 0;
+      redoBtn.disabled = historyIndex < 0 || historyIndex >= history.length - 1;
+    }
+
+    function syncToolButtons() {
+      toolPickBtn.classList.toggle("active", canvasMode === "pick");
+      toolOutlineSelectBtn.classList.toggle("active", canvasMode === "outlineSelect");
+      toolRestoreBtn.classList.toggle("active", canvasMode === "restore");
+      smartOutlineToggleBtn.classList.toggle("active", smartOutlineRemoval);
+      smartOutlineToggleBtn.setAttribute("aria-pressed", String(smartOutlineRemoval));
+
+      aiModeToggleBtn.classList.toggle("active", aiModeEnabled);
+      aiModeToggleBtn.setAttribute("aria-pressed", String(aiModeEnabled));
+      aiModeToggleBtn.textContent = aiModeEnabled ? "AI Mode: ON (A)" : "AI Mode: OFF (A)";
+
+      restoreBrushWrap.style.display = canvasMode === "restore" ? "flex" : "none";
+      canvas.style.cursor = canvasMode === "restore"
+        ? "cell"
+        : (canvasMode === "pick" ? "crosshair" : "grab");
+    }
+
+    // Theme toggle (button + T shortcut)
+    function toggleTheme() {
+      const isDark = htmlEl.getAttribute("data-theme") === "dark";
+      const next = isDark ? "light" : "dark";
+      htmlEl.setAttribute("data-theme", next);
+      themeToggleBtn.textContent = next === "dark" ? "Light Mode (T)" : "Dark Mode (T)";
+    }
+    themeToggleBtn.addEventListener("click", toggleTheme);
+
+    function hexToRgb(hex) {
+      const n = parseInt(hex.slice(1), 16);
+      return { r: (n >> 16) & 255, g: (n >> 8) & 255, b: n & 255 };
+    }
+
+    function rgbToHex(r, g, b) {
+      return "#" + [r, g, b].map(v => v.toString(16).padStart(2, "0")).join("");
+    }
+
+    function colorDist(r1, g1, b1, r2, g2, b2) {
+      const dr = r1 - r2;
+      const dg = g1 - g2;
+      const db = b1 - b2;
+      return Math.sqrt(dr * dr + dg * dg + db * db);
+    }
+
+    // Restored previous auto outline contour selection system
+    function generateAutoOutline(w, h) {
+      const pts = [];
+      const steps = 36;
+      const cx = w * 0.5;
+      const cy = h * 0.48;
+      const rx = w * 0.34;
+      const ry = h * 0.43;
+      for (let i = 0; i < steps; i++) {
+        const a = (i / steps) * Math.PI * 2;
+        const x = Math.max(0, Math.min(w - 1, Math.round(cx + Math.cos(a) * rx)));
+        const y = Math.max(0, Math.min(h - 1, Math.round(cy + Math.sin(a) * ry)));
+        pts.push({ x, y });
+      }
+      return pts;
+    }
+
+    function isInsidePolygon(x, y, poly) {
+      if (poly.length < 3) return true;
+      let inside = false;
+      for (let i = 0, j = poly.length - 1; i < poly.length; j = i++) {
+        const xi = poly[i].x, yi = poly[i].y;
+        const xj = poly[j].x, yj = poly[j].y;
+        const intersect = ((yi > y) !== (yj > y)) &&
+          (x < ((xj - xi) * (y - yi)) / ((yj - yi) || 1e-9) + xi);
+        if (intersect) inside = !inside;
+      }
+      return inside;
+    }
+
+    function isRemovalAllowedAt(x, y) {
+      if (selectorPolygon.length < 3) return true;
+      const inside = isInsidePolygon(x, y, selectorPolygon);
+      return invertOutlineToggle.checked ? !inside : inside;
+    }
+
+    function applyAIPortraitMask(outData, w, h) {
+      if (!aiModeEnabled || !aiConfidenceMask || aiConfidenceMask.length !== w * h) return;
+      const threshold = Number(aiThresholdInput.value) / 100;
+      const softBand = 0.14;
+      const low = Math.max(0.01, threshold - softBand);
+      const high = Math.min(0.99, threshold + softBand);
+      const span = Math.max(0.01, high - low);
+
+      for (let i = 0, p = 0; p < aiConfidenceMask.length; p++, i += 4) {
+        const px = p % w;
+        const py = (p / w) | 0;
+        if (!isRemovalAllowedAt(px, py)) continue;
+
+        const conf = aiConfidenceMask[p];
+        if (conf <= low) {
+          outData[i + 3] = 0;
+        } else if (conf < high) {
+          const alphaFactor = (conf - low) / span;
+          outData[i + 3] = Math.min(outData[i + 3], Math.round(alphaFactor * 255));
+        }
+      }
+    }
+
+    function applySmartOutlineRemoval(outData, w, h) {
+      if (!smartOutlineRemoval || selectorPolygon.length < 3) return;
+      for (let y = 0; y < h; y++) {
+        for (let x = 0; x < w; x++) {
+          if (isRemovalAllowedAt(x, y)) {
+            outData[(y * w + x) * 4 + 3] = 0;
+          }
+        }
+      }
+    }
+
+    smartOutlineToggleBtn.addEventListener("click", () => {
+      smartOutlineRemoval = !smartOutlineRemoval;
+      syncToolButtons();
+      if (smartOutlineRemoval) {
+        statusHint.textContent = selectorPolygon.length >= 3
+          ? `Smart ON: removing everything ${invertOutlineToggle.checked ? "outside" : "inside"} the outline.`
+          : "Smart ON: create or click Auto Outline to remove everything inside/outside the outline.";
+      } else {
+        statusHint.textContent = "Smart OFF: removing only matched colors or AI mask within the outline limit.";
+      }
+      render();
+      commitHistory();
+    });
+
+    autoOutlineBtn.addEventListener("click", () => {
+      if (!originalImageData) return;
+      selectorPolygon = generateAutoOutline(canvas.width, canvas.height);
+      statusHint.textContent = "Auto outline generated. Tap or drag points in Outline Selector to customize or toggle Invert.";
+      render();
+      commitHistory();
+    });
+
+    clearOutlineBtn.addEventListener("click", () => {
+      selectorPolygon = [];
+      statusHint.textContent = "Cleared outline selector boundary.";
+      render();
+      commitHistory();
+    });
+
+    function clearRestoredSubject() {
+      restoredPoints = [];
+      statusHint.textContent = "Cleared restored subject strokes.";
+      render();
+      commitHistory();
+    }
+
+    clearSubjectBtn.addEventListener("click", clearRestoredSubject);
+
+    function buildEdgeSeeds(w, h) {
+      const pts = [];
+      const steps = 16;
+      for (let i = 0; i <= steps; i++) {
+        const x = Math.min(w - 1, Math.max(0, Math.round((w - 1) * (i / steps))));
+        const y = Math.min(h - 1, Math.max(0, Math.round((h - 1) * (i / steps))));
+        pts.push({ x, y: 2 });
+        pts.push({ x, y: Math.max(0, h - 3) });
+        pts.push({ x: 2, y });
+        pts.push({ x: Math.max(0, w - 3), y });
+      }
+      return pts;
+    }
+
+    function seedEdgesIntoSlot(slotIdx) {
+      if (!originalImageData) return;
+      const w = canvas.width;
+      const h = canvas.height;
+      const data = originalImageData.data;
+      const cIdx = (4 * w + 4) * 4;
+      const pickedHex = rgbToHex(data[cIdx], data[cIdx + 1], data[cIdx + 2]);
+
+      const targetSlot = slots[slotIdx];
+      targetSlot.color = pickedHex;
+      targetSlot.hasColor = true;
+      targetSlot.enabled = true;
+      targetSlot.seeds = buildEdgeSeeds(w, h);
+
+      statusHint.textContent = `Seeded outer edges with ${pickedHex.toUpperCase()} for Slot #${slotIdx + 1}.`;
+      renderSlotsUI();
+      render();
+      commitHistory();
+    }
+
+    autoEdgeBtn.addEventListener("click", () => seedEdgesIntoSlot(activeSlotIndex));
+
+    clearRestoresBtn.addEventListener("click", clearRestoredSubject);
+
+    toolPickBtn.addEventListener("click", () => {
+      // Toggle Pick Color on/off; stays OFF by default
+      canvasMode = canvasMode === "pick" ? "outlineSelect" : "pick";
+      syncToolButtons();
+      statusHint.textContent = canvasMode === "pick"
+        ? `Pick Color ON: tap image to sample for Slot #${activeSlotIndex + 1}.`
+        : "Pick Color OFF: returned to Outline Selector.";
+    });
+
+    toolOutlineSelectBtn.addEventListener("click", () => {
+      canvasMode = "outlineSelect";
+      syncToolButtons();
+      statusHint.textContent = "Outline Selector mode: drag any outline point/edge to reshape, or click to add points.";
+    });
+
+    toolRestoreBtn.addEventListener("click", () => {
+      canvasMode = "restore";
+      syncToolButtons();
+      statusHint.textContent = "Restore Subject mode: drag over hair or shoulder areas to bring original pixels back.";
+    });
+
+    restoreBrushInput.addEventListener("input", () => {
+      restoreBrushVal.textContent = restoreBrushInput.value + "px";
+    });
+
+    function renderSlotsUI() {
+      slotCountLabel.textContent = String(slots.length);
+      activeSlotLabel.textContent = "#" + (activeSlotIndex + 1);
+      addSlotBtn.disabled = slots.length >= MAX_SLOTS;
+      slotsContainer.innerHTML = "";
+
+      slots.forEach((slot, idx) => {
+        const box = document.createElement("div");
+        box.className = "color-slot";
+        if (idx === activeSlotIndex) {
+          box.style.borderColor = "var(--primary)";
+        }
+
+        const header = document.createElement("div");
+        header.className = "slot-header";
+
+        const leftGroup = document.createElement("div");
+        leftGroup.className = "row";
+
+        const activeRadio = document.createElement("input");
+        activeRadio.type = "radio";
+        activeRadio.name = "activeSlotRadio";
+        activeRadio.checked = idx === activeSlotIndex;
+        activeRadio.title = "Select as active slot for tapping image";
+        activeRadio.addEventListener("change", () => {
+          activeSlotIndex = idx;
+          activeSlotLabel.textContent = "#" + (activeSlotIndex + 1);
+          renderSlotsUI();
+          commitHistory();
+        });
+
+        const badge = document.createElement("span");
+        badge.className = "slot-badge";
+        badge.textContent = "Color #" + (idx + 1);
+
+        const enabledLabel = document.createElement("label");
+        enabledLabel.className = "row";
+        enabledLabel.style.fontSize = "0.82rem";
+        enabledLabel.style.cursor = "pointer";
+        const enabledCb = document.createElement("input");
+        enabledCb.type = "checkbox";
+        enabledCb.checked = slot.enabled;
+        enabledCb.addEventListener("change", () => {
+          slot.enabled = enabledCb.checked;
+          render();
+          commitHistory();
+        });
+        enabledLabel.append(enabledCb, "Active");
+
+        leftGroup.append(activeRadio, badge, enabledLabel);
+
+        const rightGroup = document.createElement("div");
+        rightGroup.className = "row";
+
+        const colorInput = document.createElement("input");
+        colorInput.type = "color";
+        colorInput.value = slot.color;
+        colorInput.title = "Pick color from wheel";
+        colorInput.addEventListener("input", () => {
+          slot.color = colorInput.value;
+          slot.hasColor = true;
+          render();
+        });
+        colorInput.addEventListener("change", () => {
+          slot.color = colorInput.value;
+          slot.hasColor = true;
+          render();
+          commitHistory();
+        });
+
+        const modeSelect = document.createElement("select");
+        modeSelect.innerHTML = `
+          <option value="flood">Connected</option>
+          <option value="global">All Matching</option>
+        `;
+        modeSelect.value = slot.mode;
+        modeSelect.addEventListener("change", () => {
+          slot.mode = modeSelect.value;
+          if (slot.mode === "global") slot.seeds = [];
+          else if (slot.seeds.length === 0 && originalImageData) {
+            slot.seeds = buildEdgeSeeds(canvas.width, canvas.height);
+          }
+          render();
+          commitHistory();
+        });
+
+        rightGroup.append(colorInput, modeSelect);
+
+        if (slots.length > 1) {
+          const removeBtn = document.createElement("button");
+          removeBtn.type = "button";
+          removeBtn.textContent = "Remove";
+          removeBtn.style.padding = "0.3rem 0.55rem";
+          removeBtn.style.fontSize = "0.8rem";
+          removeBtn.addEventListener("click", () => {
+            slots.splice(idx, 1);
+            if (activeSlotIndex >= slots.length) {
+              activeSlotIndex = slots.length - 1;
+            }
+            renderSlotsUI();
+            render();
+            commitHistory();
+          });
+          rightGroup.append(removeBtn);
+        }
+
+        header.append(leftGroup, rightGroup);
+
+        const tolLabel = document.createElement("label");
+        tolLabel.className = "slider-label";
+        const tolTop = document.createElement("span");
+        tolTop.className = "val-row";
+        tolTop.innerHTML = `<span>Tolerance</span><strong>${slot.tolerance}</strong>`;
+        const tolSlider = document.createElement("input");
+        tolSlider.type = "range";
+        tolSlider.min = "1";
+        tolSlider.max = "200";
+        tolSlider.value = String(slot.tolerance);
+        tolSlider.addEventListener("input", () => {
+          slot.tolerance = Number(tolSlider.value);
+          tolTop.querySelector("strong").textContent = String(slot.tolerance);
+          render();
+        });
+        tolSlider.addEventListener("change", commitHistory);
+        tolLabel.append(tolTop, tolSlider);
+
+        const featherLabel = document.createElement("label");
+        featherLabel.className = "slider-label";
+        const featherTop = document.createElement("span");
+        featherTop.className = "val-row";
+        featherTop.innerHTML = `<span>Edge Softness</span><strong>${slot.feather}px</strong>`;
+        const featherSlider = document.createElement("input");
+        featherSlider.type = "range";
+        featherSlider.min = "0";
+        featherSlider.max = "8";
+        featherSlider.value = String(slot.feather);
+        featherSlider.addEventListener("input", () => {
+          slot.feather = Number(featherSlider.value);
+          featherTop.querySelector("strong").textContent = slot.feather + "px";
+          render();
+        });
+        featherSlider.addEventListener("change", commitHistory);
+        featherLabel.append(featherTop, featherSlider);
+
+        box.append(header, tolLabel, featherLabel);
+        slotsContainer.appendChild(box);
+      });
+    }
+
+    addSlotBtn.addEventListener("click", () => {
+      if (slots.length >= MAX_SLOTS) return;
+      slots.push(createSlot(slots.length));
+      activeSlotIndex = slots.length - 1;
+      renderSlotsUI();
+      render();
+      commitHistory();
+    });
+
+    // Unified image loader used by file input, drag & drop, and clipboard paste
+    function loadImageFromDataUrl(dataUrl, sourceLabel = "Loaded image") {
+      const img = new Image();
+      img.onload = async () => {
+        const maxDim = 1400;
+        let w = img.width;
+        let h = img.height;
+        if (w > maxDim || h > maxDim) {
+          const ratio = Math.min(maxDim / w, maxDim / h);
+          w = Math.round(w * ratio);
+          h = Math.round(h * ratio);
+        }
+        canvas.width = w;
+        canvas.height = h;
+        ctx.drawImage(img, 0, 0, w, h);
+        originalImageData = ctx.getImageData(0, 0, w, h);
+
+        slots = [createSlot(0)];
+        activeSlotIndex = 0;
+        aiConfidenceMask = null;
+        restoredPoints = [];
+        selectorPolygon = [];
+        history = [];
+        historyIndex = -1;
+
+        resetBtn.disabled = false;
+        downloadPngBtn.disabled = false;
+        downloadJpgBtn.disabled = false;
+        aiReRunBtn.disabled = false;
+
+        const data = originalImageData.data;
+        const cIdx = (4 * w + 4) * 4;
+        slots[0].color = rgbToHex(data[cIdx], data[cIdx + 1], data[cIdx + 2]);
+        slots[0].hasColor = true;
+        slots[0].seeds = buildEdgeSeeds(w, h);
+
+        renderSlotsUI();
+
+        if (aiModeEnabled) {
+          await runPortraitAISegmentation(true);
+        } else {
+          statusHint.textContent = `${sourceLabel} ready. Press A for AI Mode or use Outline & Background tools.`;
+          render();
+          commitHistory();
+        }
+      };
+      img.src = dataUrl;
+    }
+
+    function handleImageFile(file, sourceLabel = "Uploaded image") {
+      if (!file || !file.type.startsWith("image/")) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        loadImageFromDataUrl(ev.target.result, sourceLabel);
+      };
+      reader.readAsDataURL(file);
+    }
+
+    uploadInput.addEventListener("change", (e) => {
+      const file = e.target.files[0];
+      if (file) handleImageFile(file, "Uploaded image");
+    });
+
+    // Drag & Drop image onto canvas / drop zone
+    ["dragenter", "dragover"].forEach(evtName => {
+      canvasDropZone.addEventListener(evtName, (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        canvasDropZone.classList.add("drag-over");
+      });
+    });
+
+    ["dragleave", "dragend"].forEach(evtName => {
+      canvasDropZone.addEventListener(evtName, (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        if (!canvasDropZone.contains(e.relatedTarget)) {
+          canvasDropZone.classList.remove("drag-over");
+        }
+      });
+    });
+
+    canvasDropZone.addEventListener("drop", (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      canvasDropZone.classList.remove("drag-over");
+      const file = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0];
+      if (file && file.type.startsWith("image/")) {
+        handleImageFile(file, "Dropped image");
+      }
+    });
+
+    // Paste image from clipboard (Ctrl+V / Cmd+V)
+    window.addEventListener("paste", (e) => {
+      const activeTag = document.activeElement && document.activeElement.tagName.toLowerCase();
+      if (activeTag === "input" || activeTag === "textarea" || activeTag === "select") return;
+      const items = e.clipboardData && e.clipboardData.items;
+      if (!items) return;
+      for (const item of items) {
+        if (item.type && item.type.startsWith("image/")) {
+          const blob = item.getAsFile();
+          if (blob) {
+            e.preventDefault();
+            handleImageFile(blob, "Pasted image");
+            break;
+          }
+        }
+      }
+    });
+
+    function getCanvasCoords(e) {
+      const rect = canvas.getBoundingClientRect();
+      const scaleX = canvas.width / rect.width;
+      const scaleY = canvas.height / rect.height;
+      return {
+        x: Math.floor((e.clientX - rect.left) * scaleX),
+        y: Math.floor((e.clientY - rect.top) * scaleY)
+      };
+    }
+
+    function findNearestOutlineVertex(x, y, maxDist = 18) {
+      let bestIdx = -1;
+      let bestDist = maxDist;
+      for (let i = 0; i < selectorPolygon.length; i++) {
+        const d = Math.hypot(selectorPolygon[i].x - x, selectorPolygon[i].y - y);
+        if (d <= bestDist) {
+          bestDist = d;
+          bestIdx = i;
+        }
+      }
+      return bestIdx;
+    }
+
+    function findNearestSegmentInsertIndex(x, y, maxDist = 16) {
+      if (selectorPolygon.length < 3) return -1;
+      let bestIdx = -1;
+      let bestDist = maxDist;
+      for (let i = 0; i < selectorPolygon.length; i++) {
+        const a = selectorPolygon[i];
+        const b = selectorPolygon[(i + 1) % selectorPolygon.length];
+        const dx = b.x - a.x;
+        const dy = b.y - a.y;
+        const lenSq = dx * dx + dy * dy || 1;
+        const t = Math.max(0, Math.min(1, ((x - a.x) * dx + (y - a.y) * dy) / lenSq));
+        const projX = a.x + t * dx;
+        const projY = a.y + t * dy;
+        const d = Math.hypot(x - projX, y - projY);
+        if (d <= bestDist) {
+          bestDist = d;
+          bestIdx = i + 1;
+        }
+      }
+      return bestIdx;
+    }
+
+    canvas.addEventListener("pointerdown", (e) => {
+      if (!originalImageData) return;
+      const { x, y } = getCanvasCoords(e);
+      if (x < 0 || y < 0 || x >= canvas.width || y >= canvas.height) return;
+
+      const hitIdx = findNearestOutlineVertex(x, y, canvasMode === "outlineSelect" ? 20 : 12);
+      if (hitIdx !== -1) {
+        draggedVertexIndex = hitIdx;
+        canvas.setPointerCapture(e.pointerId);
+        canvas.style.cursor = "grabbing";
+        statusHint.textContent = `Dragging outline point #${hitIdx + 1}...`;
+        render();
+        return;
+      }
+
+      if (canvasMode === "outlineSelect") {
+        const segIdx = findNearestSegmentInsertIndex(x, y, 16);
+        if (segIdx !== -1) {
+          selectorPolygon.splice(segIdx, 0, { x, y });
+          draggedVertexIndex = segIdx;
+          canvas.setPointerCapture(e.pointerId);
+          canvas.style.cursor = "grabbing";
+          statusHint.textContent = `Inserted & dragging outline point #${segIdx + 1}...`;
+          render();
+          return;
+        }
+
+        selectorPolygon.push({ x, y });
+        draggedVertexIndex = selectorPolygon.length - 1;
+        canvas.setPointerCapture(e.pointerId);
+        statusHint.textContent = `Outline point #${selectorPolygon.length} added at (${x}, ${y}). Drag to adjust.`;
+        render();
+        return;
+      }
+
+      if (canvasMode === "restore") {
+        isRestoringStroke = true;
+        canvas.setPointerCapture(e.pointerId);
+        restoredPoints.push({ x, y, r: Number(restoreBrushInput.value) });
+        render();
+        return;
+      }
+
+      if (canvasMode === "pick") {
+        const idx = (y * canvas.width + x) * 4;
+        const data = originalImageData.data;
+        const pickedHex = rgbToHex(data[idx], data[idx + 1], data[idx + 2]);
+
+        const currentSlot = slots[activeSlotIndex];
+        currentSlot.color = pickedHex;
+        currentSlot.hasColor = true;
+        currentSlot.enabled = true;
+
+        if (currentSlot.mode === "flood") {
+          currentSlot.seeds.push({ x, y });
+        } else {
+          currentSlot.seeds = [{ x, y }];
+        }
+
+        statusHint.textContent = `Slot #${activeSlotIndex + 1} sampled ${pickedHex.toUpperCase()} at (${x}, ${y}).`;
+        renderSlotsUI();
+        render();
+        commitHistory();
+      }
+    });
+
+    canvas.addEventListener("pointermove", (e) => {
+      if (!originalImageData) return;
+      const { x, y } = getCanvasCoords(e);
+      const clampedX = Math.max(0, Math.min(canvas.width - 1, x));
+      const clampedY = Math.max(0, Math.min(canvas.height - 1, y));
+
+      if (draggedVertexIndex !== -1 && selectorPolygon[draggedVertexIndex]) {
+        selectorPolygon[draggedVertexIndex] = { x: clampedX, y: clampedY };
+        render();
+        return;
+      }
+
+      if (isRestoringStroke && canvasMode === "restore") {
+        restoredPoints.push({ x: clampedX, y: clampedY, r: Number(restoreBrushInput.value) });
+        render();
+        return;
+      }
+
+      const nearIdx = findNearestOutlineVertex(clampedX, clampedY, 16);
+      if (nearIdx !== hoveredVertexIndex) {
+        hoveredVertexIndex = nearIdx;
+        if (hoveredVertexIndex !== -1) {
+          canvas.style.cursor = "grab";
+        } else {
+          canvas.style.cursor = canvasMode === "restore"
+            ? "cell"
+            : (canvasMode === "pick" ? "crosshair" : "grab");
+        }
+        render();
+      }
+    });
+
+    function finishPointerInteraction(e) {
+      if (draggedVertexIndex !== -1) {
+        draggedVertexIndex = -1;
+        canvas.style.cursor = hoveredVertexIndex !== -1
+          ? "grab"
+          : (canvasMode === "restore" ? "cell" : (canvasMode === "pick" ? "crosshair" : "grab"));
+        statusHint.textContent = "Outline updated. Drag any point to refine further.";
+        if (e && canvas.hasPointerCapture(e.pointerId)) {
+          canvas.releasePointerCapture(e.pointerId);
+        }
+        render();
+        commitHistory();
+      }
+
+      if (isRestoringStroke) {
+        isRestoringStroke = false;
+        if (e && canvas.hasPointerCapture(e.pointerId)) {
+          canvas.releasePointerCapture(e.pointerId);
+        }
+        commitHistory();
+      }
+    }
+
+    canvas.addEventListener("pointerup", finishPointerInteraction);
+    canvas.addEventListener("pointercancel", finishPointerInteraction);
+
+    function applyRestoredMask(srcData, outData, w, h) {
+      if (restoredPoints.length === 0) return;
+      for (const pt of restoredPoints) {
+        const r = pt.r;
+        const rSq = r * r;
+        const minX = Math.max(0, Math.floor(pt.x - r));
+        const maxX = Math.min(w - 1, Math.ceil(pt.x + r));
+        const minY = Math.max(0, Math.floor(pt.y - r));
+        const maxY = Math.min(h - 1, Math.ceil(pt.y + r));
+
+        for (let py = minY; py <= maxY; py++) {
+          const dy = py - pt.y;
+          for (let px = minX; px <= maxX; px++) {
+            const dx = px - pt.x;
+            if (dx * dx + dy * dy <= rSq) {
+              const idx = (py * w + px) * 4;
+              outData[idx] = srcData[idx];
+              outData[idx + 1] = srcData[idx + 1];
+              outData[idx + 2] = srcData[idx + 2];
+              outData[idx + 3] = srcData[idx + 3];
+            }
+          }
+        }
+      }
+    }
+
+    function applySlotRemoval(srcData, outData, w, h, slot) {
+      if (!slot.enabled || !slot.hasColor) return;
+
+      const target = hexToRgb(slot.color);
+      const tol = Number(slot.tolerance);
+      const featherBand = Number(slot.feather) * 14;
+
+      if (slot.mode === "global") {
+        for (let i = 0; i < outData.length; i += 4) {
+          if (outData[i + 3] === 0) continue;
+          const px = (i / 4) % w;
+          const py = Math.floor((i / 4) / w);
+          if (!isRemovalAllowedAt(px, py)) continue;
+
+          const d = colorDist(srcData[i], srcData[i + 1], srcData[i + 2], target.r, target.g, target.b);
+          if (d <= tol) {
+            outData[i + 3] = 0;
+          } else if (featherBand > 0 && d <= tol + featherBand) {
+            const factor = (d - tol) / featherBand;
+            outData[i + 3] = Math.min(outData[i + 3], Math.round(factor * 255));
+          }
+        }
+      } else {
+        const visited = new Uint8Array(w * h);
+        const stack = [];
+        const seeds = slot.seeds.length > 0 ? slot.seeds : [{ x: 0, y: 0 }];
+
+        for (const pt of seeds) {
+          const pIdx = pt.y * w + pt.x;
+          if (!visited[pIdx]) {
+            visited[pIdx] = 1;
+            stack.push(pt.x, pt.y);
+          }
+        }
+
+        while (stack.length > 0) {
+          const cy = stack.pop();
+          const cx = stack.pop();
+          const idx = (cy * w + cx) * 4;
+          const d = colorDist(srcData[idx], srcData[idx + 1], srcData[idx + 2], target.r, target.g, target.b);
+
+          if (d <= tol) {
+            if (isRemovalAllowedAt(cx, cy)) {
+              outData[idx + 3] = 0;
+            }
+            if (cx > 0 && !visited[cy * w + (cx - 1)]) { visited[cy * w + (cx - 1)] = 1; stack.push(cx - 1, cy); }
+            if (cx < w - 1 && !visited[cy * w + (cx + 1)]) { visited[cy * w + (cx + 1)] = 1; stack.push(cx + 1, cy); }
+            if (cy > 0 && !visited[(cy - 1) * w + cx]) { visited[(cy - 1) * w + cx] = 1; stack.push(cx, cy - 1); }
+            if (cy < h - 1 && !visited[(cy + 1) * w + cx]) { visited[(cy + 1) * w + cx] = 1; stack.push(cx, cy + 1); }
+          } else if (featherBand > 0 && d <= tol + featherBand && isRemovalAllowedAt(cx, cy)) {
+            const factor = (d - tol) / featherBand;
+            outData[idx + 3] = Math.min(outData[idx + 3], Math.round(factor * 255));
+          }
+        }
+      }
+    }
+
+    function drawSelectorOverlay(targetCtx) {
+      if (!selectorPolygon.length) return;
+      targetCtx.save();
+      targetCtx.beginPath();
+      targetCtx.moveTo(selectorPolygon[0].x, selectorPolygon[0].y);
+      for (let i = 1; i < selectorPolygon.length; i++) {
+        targetCtx.lineTo(selectorPolygon[i].x, selectorPolygon[i].y);
+      }
+      if (selectorPolygon.length >= 3) {
+        targetCtx.closePath();
+      }
+      targetCtx.lineWidth = 2.5;
+      targetCtx.setLineDash([8, 8]);
+
+      targetCtx.lineDashOffset = -antOffset;
+      targetCtx.strokeStyle = "#000000";
+      targetCtx.stroke();
+
+      targetCtx.lineDashOffset = -antOffset + 8;
+      targetCtx.strokeStyle = "#ffffff";
+      targetCtx.stroke();
+
+      targetCtx.setLineDash([]);
+      selectorPolygon.forEach((pt, idx) => {
+        const isActiveHandle = idx === draggedVertexIndex || idx === hoveredVertexIndex;
+        targetCtx.beginPath();
+        targetCtx.arc(pt.x, pt.y, isActiveHandle ? 6.5 : 4.5, 0, Math.PI * 2);
+        targetCtx.fillStyle = isActiveHandle ? "#3b82f6" : "#ffffff";
+        targetCtx.fill();
+        targetCtx.lineWidth = 1.5;
+        targetCtx.strokeStyle = "#000000";
+        targetCtx.stroke();
+      });
+      targetCtx.restore();
+    }
+
+    function render(includeSelectorOverlay = true, forceSolidForJpg = false) {
+      if (!originalImageData) return;
+
+      const w = canvas.width;
+      const h = canvas.height;
+      const src = originalImageData.data;
+      const cutout = new ImageData(new Uint8ClampedArray(src), w, h);
+      const out = cutout.data;
+
+      if (aiModeEnabled && aiConfidenceMask) {
+        applyAIPortraitMask(out, w, h);
+      } else if (smartOutlineRemoval && selectorPolygon.length >= 3) {
+        applySmartOutlineRemoval(out, w, h);
+      } else {
+        for (const slot of slots) {
+          applySlotRemoval(src, out, w, h, slot);
+        }
+      }
+
+      applyRestoredMask(src, out, w, h);
+
+      const subjectCanvas = document.createElement("canvas");
+      subjectCanvas.width = w;
+      subjectCanvas.height = h;
+      const sCtx = subjectCanvas.getContext("2d");
+      sCtx.putImageData(cutout, 0, 0);
+
+      ctx.clearRect(0, 0, w, h);
+
+      if (bgTypeInput.value === "solid") {
+        ctx.fillStyle = bgColorInput.value;
+        ctx.fillRect(0, 0, w, h);
+      } else if (forceSolidForJpg) {
+        ctx.fillStyle = "#ffffff";
+        ctx.fillRect(0, 0, w, h);
+      }
+
+      if (outlineToggle.checked) {
+        const thickness = Number(outlineSizeInput.value);
+        const outlineCanvas = document.createElement("canvas");
+        outlineCanvas.width = w;
+        outlineCanvas.height = h;
+        const oCtx = outlineCanvas.getContext("2d");
+
+        const steps = 24;
+        for (let i = 0; i < steps; i++) {
+          const angle = (i * 2 * Math.PI) / steps;
+          const dx = Math.cos(angle) * thickness;
+          const dy = Math.sin(angle) * thickness;
+          oCtx.drawImage(subjectCanvas, dx, dy);
+        }
+
+        oCtx.globalCompositeOperation = "source-in";
+        oCtx.fillStyle = outlineColorInput.value;
+        oCtx.fillRect(0, 0, w, h);
+
+        ctx.drawImage(outlineCanvas, 0, 0);
+      }
+
+      ctx.drawImage(subjectCanvas, 0, 0);
+
+      if (includeSelectorOverlay) {
+        drawSelectorOverlay(ctx);
+      }
+    }
+
+    // Animate black-and-white marching ants outline
+    setInterval(() => {
+      if (!originalImageData || !selectorPolygon.length) return;
+      antOffset = (antOffset + 1) % 16;
+      render(true);
+    }, 90);
+
+    // Undo, Redo & Download actions
+    function triggerUndo() {
+      if (historyIndex <= 0) return;
+      isRestoringHistory = true;
+      historyIndex -= 1;
+      applySnapshot(history[historyIndex]);
+      isRestoringHistory = false;
+      statusHint.textContent = "Undid last change.";
+    }
+
+    function triggerRedo() {
+      if (historyIndex < 0 || historyIndex >= history.length - 1) return;
+      isRestoringHistory = true;
+      historyIndex += 1;
+      applySnapshot(history[historyIndex]);
+      isRestoringHistory = false;
+      statusHint.textContent = "Redid change.";
+    }
+
+    function triggerDownload(format = "png") {
+      if (!originalImageData || downloadPngBtn.disabled) return;
+      const isJpg = format.toLowerCase() === "jpg" || format.toLowerCase() === "jpeg";
+      render(false, isJpg);
+      const mimeType = isJpg ? "image/jpeg" : "image/png";
+      const fileName = isJpg ? "edited-image.jpg" : "edited-image.png";
+      canvas.toBlob((blob) => {
+        render(true, false);
+        if (!blob) return;
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = fileName;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+      }, mimeType, isJpg ? 0.92 : undefined);
+      statusHint.textContent = `Downloaded ${fileName}.`;
+    }
+
+    undoBtn.addEventListener("click", triggerUndo);
+    redoBtn.addEventListener("click", triggerRedo);
+    downloadPngBtn.addEventListener("click", () => triggerDownload("png"));
+    downloadJpgBtn.addEventListener("click", () => triggerDownload("jpg"));
+
+    // Keyboard shortcuts: Ctrl+Z (Undo), Ctrl+Y (Redo), Ctrl+S (Confirm Download Format), T (Theme), A (AI Mode), J (JPG), P (PNG)
+    window.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        infoModal.classList.remove("open");
+        saveFormatModal.classList.remove("open");
+        return;
+      }
+
+      const activeTag = document.activeElement && document.activeElement.tagName.toLowerCase();
+      const isTypingField = activeTag === "input" || activeTag === "textarea" || activeTag === "select";
+
+      const mod = e.ctrlKey || e.metaKey;
+      const key = e.key.toLowerCase();
+
+      if (mod) {
+        if (key === "z" && !e.shiftKey) {
+          e.preventDefault();
+          triggerUndo();
+        } else if (key === "y" || (key === "z" && e.shiftKey)) {
+          e.preventDefault();
+          triggerRedo();
+        } else if (key === "s") {
+          e.preventDefault();
+          openSaveFormatModal();
+        }
+        return;
+      }
+
+      if (e.altKey || isTypingField) return;
+
+      if (key === "t") {
+        e.preventDefault();
+        toggleTheme();
+      } else if (key === "a") {
+        e.preventDefault();
+        toggleAIMode();
+      } else if (key === "j") {
+        e.preventDefault();
+        triggerDownload("jpg");
+      } else if (key === "p") {
+        e.preventDefault();
+        triggerDownload("png");
+      }
+    });
+
+    // Global controls listeners
+    outlineSizeInput.addEventListener("input", () => {
+      outlineSizeVal.textContent = outlineSizeInput.value + "px";
+      render();
+    });
+    outlineSizeInput.addEventListener("change", commitHistory);
+
+    [invertOutlineToggle, bgTypeInput, bgColorInput, outlineToggle, outlineColorInput].forEach(el => {
+      el.addEventListener("input", render);
+      el.addEventListener("change", () => {
+        render();
+        commitHistory();
+      });
+    });
+
+    resetBtn.addEventListener("click", () => {
+      if (!originalImageData) return;
+      slots = [createSlot(0)];
+      activeSlotIndex = 0;
+      canvasMode = "outlineSelect";
+      smartOutlineRemoval = false;
+      aiModeEnabled = false;
+      restoredPoints = [];
+      selectorPolygon = [];
+      invertOutlineToggle.checked = false;
+      bgTypeInput.value = "transparent";
+      outlineToggle.checked = false;
+      statusHint.textContent = "Reset to original image.";
+      syncToolButtons();
+      renderSlotsUI();
+      render();
+      commitHistory();
+    });
+
+    syncToolButtons();
+    refreshCacheBadge();
+    renderSlotsUI();
+  </script>
+</body>
+</html>
